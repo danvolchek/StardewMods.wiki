@@ -4,7 +4,7 @@
 
 # Contents
 * [Introduction](#introduction)
-* [Making the Content Pack](#making-the-content-pack)
+* [Making the content pack](#making-the-content-pack)
 * [Sample manifest.json](#sample-manifestjson)
 * [Sample content.json](#sample-contentjson)
 * [content.json format](#contentjson-format)
@@ -15,7 +15,7 @@ In order to add door textures that map modders can use in their maps you need to
 
 If you're familiar with Content Patcher, this is almost exactly like that except the format of the `content.json` is different.
 
-## Making the Content Pack
+## Making the content pack
 
 1. Make a generic empty [content pack](https://stardewvalleywiki.com/Modding:Content_packs), using `cat.betterdoors` in the `ContentPackFor` field. You can edit the example [manifest.json](#Sample-manifestjson) below.
 2. Create a content.json and paste the sample [content.json](#Sample-contentjson) below.
