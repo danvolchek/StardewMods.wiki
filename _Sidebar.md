@@ -1,2 +1,3 @@
- - [[Better Doors]]
-   - [[Adding Door Textures]]
+- [[Home]]
+  - [[Better Doors]]
+    - [[Adding Door Textures]]
