@@ -7,13 +7,13 @@
 - [Example](#example)
 
 ## Introduction
-In order to add a door to your map there are a couple different tile properties you need to set. Some things to note:
+In order to add a door to your map there are a couple different custom tile properties you need to set. Some things to note:
 
  - All properties go on the **Back** layer.
  - All properties go on the **bottom** tile where you want to place the door.
  - Make sure the bottom, middle, and top tiles of where the door will go only have tiles on the **Back** layer. Anything else will be overwritten when Better Doors draws the doors.
 
-Here are the string tile properties you need to set:
+In order to add tile properties (using Tiled), add an object named `TileData` to the `Back` layer. Set the custom string properties as follows:
 
 |  Property Name | Required | Property value                                                                                        |
 |----------------|----------|-------------------------------------------------------------------------------------------------------|
