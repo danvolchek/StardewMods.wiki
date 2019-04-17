@@ -34,3 +34,10 @@ These are optional. If you don't want any extras, don't include the property. Th
 | `double`    | Makes the door a double door. If the door is a vertical door and has another door right next to it **also** marked as a double door, then opening either of the doors will open both. |
 
 Example strings: `automatic` or `automatic double` or `double`, etc.
+
+## Example
+Here's how this all might look when put together using Tiled:
+
+[[https://i.imgur.com/O25UU8q.png]]
+
+This makes a light, vertical, left opening door from vanilla that also is automatic.
