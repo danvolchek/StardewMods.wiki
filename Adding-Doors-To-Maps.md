@@ -1,5 +1,12 @@
 ← [[Better Doors]]
 
+# Table of Contents
+- [Introduction](#introduction)
+- [Door property format](#door-property-format)
+- [DoorExtras property format](#doorextras-property-format)
+- [Example](#example)
+
+## Introduction
 In order to add a door to your map there are a couple different tile properties you need to set. Some things to note:
 
  - All properties go on the **Back** layer.
