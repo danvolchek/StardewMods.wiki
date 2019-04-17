@@ -3,10 +3,12 @@
 ### See the bottom of the page for an example content pack you can download to see how this actually works
 
 # Contents
-- [Introduction](#introduction)
-- [manifest.json](#manifestjson)
-- [content.json](#contentjson)
-- [Door images](#door-images)
+* [Introduction](#introduction)
+* [Making the Content Pack](#making-the-content-pack)
+* [Sample manifest.json](#sample-manifestjson)
+* [Sample content.json](#sample-contentjson)
+* [content.json format](#contentjson-format)
+* [Door images](#door-images)
 
 ## Introduction
 In order to add door textures that map modders can use in their maps you need to create a [content pack](https://stardewvalleywiki.com/Modding:Content_packs) for Better Doors.
@@ -68,6 +70,7 @@ Leave the version as is and add an entry following the above format for every do
 
 The doors you draw have to follow the format of the door images in game. Here's what that looks like:
 
-[[https://i.imgur.com/Tv4jbHK.png]]
+[[https://i.imgur.com/3aym7aV.png]]
 
-The animation is composed of four frames. Each frame is 3 tiles tall and 1 tile wide. Each tile needs to be 16x16 pixels. If you want an example door to draw from, see the example content pack below.
+The animation is composed of four frames. Each frame is 3 tiles tall and 1 tile wide. Each tile needs to be 16x16 pixels. So each animation should be 64x48 pixels.
+
