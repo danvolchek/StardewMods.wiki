@@ -2,7 +2,7 @@
 
 ### See the bottom of the page for an example content pack you can download to see how this actually works
 
-# Table of Contents
+# Contents
 - [Introduction](#introduction)
 - [manifest.json](#manifestjson)
 - [content.json](#contentjson)
@@ -11,9 +11,17 @@
 ## Introduction
 In order to add door textures that map modders can use in their maps you need to create a [content pack](https://stardewvalleywiki.com/Modding:Content_packs) for Better Doors.
 
-This is almost exactly like making one for Content Patcher, except the format of the `content.json` is different and you have to make the `manifest.json` a little different.
+If you're familiar with Content Patcher, this is almost exactly like that except the format of the `content.json` is different.
 
-## manifest.json
+## Making the Content Pack
+
+1. Make a generic empty [content pack](https://stardewvalleywiki.com/Modding:Content_packs), using `cat.betterdoors` in the `ContentPackFor` field. You can edit the example [manifest.json](#Sample-manifestjson) below.
+2. Create a content.json and paste the sample [content.json](#Sample-contentjson) below.
+3. Change content.json to do what you want (see [the content.json format](#contentjson-format)).
+4. Add a door images matching your content.json (see [an example door image](#Door-images)).
+
+
+## Sample manifest.json
 Your manifest.json should look something like this
 ```js
 {
@@ -32,37 +40,29 @@ Your manifest.json should look something like this
 ```
 Change everything inside the `<>` (and remove the `<>` once you've changed it) but leave everything else as is. See https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest for more info.
 
-## content.json
+## Sample content.json
 Your content.json should look something like this:
 ```js
 {
   "Version": "1.0",
-  "Doors": [
-    {
-      "ImageFilePath": "assets/coolDoors.png",
-      "TopLeftTileIndex": 0,
-      "Name": "coolDoor1"
-    },
-    {
-      "ImageFilePath": "assets/coolDoors.png",
-      "TopLeftTileIndex": 4,
-      "Name": "coolDoor2"
-    },
-    {
-      "ImageFilePath": "assets/spookyDoors.png",
-      "TopLeftTileIndex": 0,
-      "Name": "spookyDoor"
-    }
-  ]
+  "Doors": {
+    "assets/coolDoors.png": [
+      "coolDoor",
+      "superCoolDoor"
+    ],
+    "assets/spookyDoors.png": [
+      "spookyDoor"
+    ],
+    // add more of these here if you want/remove them/etc
+  }
 }
 ```
-Leave the version as is and add a `{}` block following the above format for every door you want to add. Here's how the block works:
+In this example, two doors are loaded from `assets/coolDoors.png` and one from `assets/spookyDoors.png`. You would need both of those images for it to work. You can put as many door images as you want in one file or separate them how you want.
 
-| Field            | Description                                                                         |
-|------------------|-------------------------------------------------------------------------------------|
-| ImageFilePath    | The relative path to the image holding the door texture.                            |
-| TopLeftTileIndex | The tile index of the top left tile in the door animation. If you have multiple doors in the same image, this is how you distinguish where they are. Tile indexes start from 0 and go left to right, top down. Each tile is 16x16 tall. For example, if your door starts at pixel position x:64, y:0 then the tile index is 3. |
-| Name             | The name of the door map modders will use. Can't have spaces.                       |
+## content.json format
+Leave the version as is and add an entry following the above format for every door you want to add. Here's how the each one works:
+ - The key is the path to the image that has the doors.
+ - The value is a comma separated list of door names. This is how the map modder will refer to your door. These should go left to right and then top to bottom.
 
 ## Door images
 
