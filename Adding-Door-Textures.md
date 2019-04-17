@@ -61,7 +61,7 @@ Leave the version as is and add a `{}` block following the above format for ever
 | Field            | Description                                                                         |
 |------------------|-------------------------------------------------------------------------------------|
 | ImageFilePath    | The relative path to the image holding the door texture.                            |
-| TopLeftTileIndex | The tile index of the top left tile in the door animation. If you have multiple doors in the same image, this is how you distinguish where they are. Tile indexes start from 0 and go left to right, top down. Each tile is 16x16 tall. For example, if your door starts at pixel position x: 64, y:0 then the tile index is 3. |
+| TopLeftTileIndex | The tile index of the top left tile in the door animation. If you have multiple doors in the same image, this is how you distinguish where they are. Tile indexes start from 0 and go left to right, top down. Each tile is 16x16 tall. For example, if your door starts at pixel position x:64, y:0 then the tile index is 3. |
 | Name             | The name of the door map modders will use. Can't have spaces.                       |
 
 ## Door images
