@@ -1,6 +1,6 @@
 ← [[Better Doors]]
 
-# Table of Contents
+# Contents
 - [Introduction](#introduction)
 - [Door property format](#door-property-format)
 - [DoorExtras property format](#doorextras-property-format)
