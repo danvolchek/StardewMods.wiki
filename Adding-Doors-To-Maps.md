@@ -5,6 +5,7 @@
 - [Door property format](#door-property-format)
 - [DoorExtras property format](#doorextras-property-format)
 - [Example](#example)
+- [Vanilla door textures](#vanilla-door-textures)
 
 ## Introduction
 In order to add a door to your map there are a couple different custom tile properties you need to set. Some things to note:
@@ -26,7 +27,7 @@ In order to add tile properties (using Tiled), add an object named `TileData` to
 | Name             | Value                                                                                 | Description                                                                                                      |
 |------------------|---------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
 | modId            |  For SDV:<ul><li>`vanilla`</li></ul> For mods:  <ul><li>the mod unique id</li></ul>                                 | The mod providing the textures.                                                                                  |
-| doorName         | For SDV, one of: <ul><li>`light`</li><li>`window`</li><li>`saloon`</li></ul> For mods:  <ul><li>Depends on the mod</li></ul> | The name of the door you want to use. For mods, the mod should tell you valid names.                             |
+| doorName         | For SDV, one of: <ul><li>`light`</li><li>`window`</li><li>`saloon`</li></ul> For mods:  <ul><li>Depends on the mod</li></ul> | The name of the door you want to use. For mods, the mod should tell you valid names. See [Vanilla door textures](#vanilla-door-textures) for what the vanilla doors look like.                             |
 | orientation      | `horizontal` or `vertical`                                                            | The way the hallway the door is placed in goes. Horizontal means left to right and Vertical means top to bottom. |
 | openingDirection | `left` or `right`                                                                     | The way the door opens when you look at it.                                                                      |
 
@@ -48,3 +49,10 @@ Here's how this all might look when put together using Tiled:
 [[https://i.imgur.com/Ipe4CWa.png]]
 
 This makes a light, vertical, left opening door from vanilla that also is automatic.
+
+## Vanilla door textures
+Here are the textures SDV provides:
+
+[[https://i.imgur.com/3KfL5nD.png]]
+
+From left to right they're named `light`, `window`, and `saloon`.
