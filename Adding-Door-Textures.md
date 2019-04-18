@@ -9,6 +9,7 @@
 * [Sample content.json](#sample-contentjson)
 * [content.json format](#contentjson-format)
 * [Door images](#door-images)
+* [Example content pack](#example-content-pack)
 
 ## Introduction
 In order to add door textures that map modders can use in their maps you need to create a [content pack](https://stardewvalleywiki.com/Modding:Content_packs) for Better Doors.
@@ -74,5 +75,5 @@ The doors you draw have to follow the format of the door images in game. Here's 
 
 The animation is composed of four frames. Each frame is 3 tiles tall and 1 tile wide. Each tile needs to be 16x16 pixels. So each animation should be 64x48 pixels.
 
-## Example Content Pack
+## Example content pack
 [[https://github.com/danvolchek/StardewMods/files/3091992/ExampleDoorPack.zip]]
