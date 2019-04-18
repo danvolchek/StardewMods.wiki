@@ -12,7 +12,10 @@
 * [Example content pack](#example-content-pack)
 
 ## Introduction
-In order to add door textures that map modders can use in their maps you need to create a [content pack](https://stardewvalleywiki.com/Modding:Content_packs) for Better Doors.
+
+**If you just want to use one of SDV's built in door textures, see [[Adding Doors To Maps]]**. This page explains how to make Better Doors recognize custom textures.
+
+In order to add custom door textures that map modders can use in their maps you need to create a [content pack](https://stardewvalleywiki.com/Modding:Content_packs) for Better Doors.
 
 If you're familiar with Content Patcher, this is almost exactly like that except the format of the `content.json` is different.
 
