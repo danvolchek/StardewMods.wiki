@@ -45,6 +45,6 @@ Example strings: `automatic` or `automatic double` or `double`, etc.
 ## Example
 Here's how this all might look when put together using Tiled:
 
-[[https://i.imgur.com/XC3r8pw.png]]
+[[https://i.imgur.com/Ipe4CWa.png]]
 
 This makes a light, vertical, left opening door from vanilla that also is automatic.
