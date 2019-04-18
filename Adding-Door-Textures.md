@@ -13,7 +13,7 @@
 
 ## Introduction
 
-**If you just want to use one of SDV's built in door textures, see [[Adding Doors To Maps]]**. This page explains how to make Better Doors recognize custom textures.
+**If you just want to use one of SDV's built in door textures, see [[Adding Doors To Maps]]. This page explains how to make Better Doors recognize custom textures.**
 
 In order to add custom door textures that map modders can use in their maps you need to create a [content pack](https://stardewvalleywiki.com/Modding:Content_packs) for Better Doors.
 
