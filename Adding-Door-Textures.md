@@ -76,6 +76,7 @@ The doors you draw have to follow the format of the door images in game. Here's 
 The animation is composed of four frames. Each frame is 3 tiles tall and 1 tile wide. Each tile needs to be 16x16 pixels. So each animation should be 64x48 pixels.
 
 ## Example content pack
+Download the example pack by clicking on this link:
 [[https://github.com/danvolchek/StardewMods/files/3091992/ExampleDoorPack.zip]]
 
 With this pack, map makers can use `example.exampledoorpack` as a unique id when setting door properties and use the following names:
