@@ -17,7 +17,7 @@ In order to add tile properties (using Tiled), add an object named `TileData` to
 
 |  Property Name | Required | Property value                                                                                        |
 |----------------|----------|-------------------------------------------------------------------------------------------------------|
-| DoorVersion    | Yes      | Just use `1.0`.                                                                                       |
+| DoorVersion    | Yes      | Just use `1.0.0`.                                                                                       |
 | Door           | Yes      | A string in this format: `modId doorName orientation openingDirection`. See below for an explanation. |
 | DoorExtras     | Optional | A string containing space separated words. See below for an explanation.                              |
 
