@@ -46,7 +46,7 @@ Change everything inside the `<>` (and remove the `<>` once you've changed it) b
 Your content.json should look something like this:
 ```js
 {
-  "Version": "1.0",
+  "Version": "1.0.0",
   "Doors": {
     "assets/coolDoors.png": [
       "coolDoor",
