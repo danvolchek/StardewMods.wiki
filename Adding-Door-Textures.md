@@ -65,7 +65,8 @@ In this example, two doors are loaded from `assets/coolDoors.png` and one from `
 ## content.json format
 Leave the version as is and add an entry following the above format for every door you want to add. Here's how the each one works:
  - The key is the path to the image that has the doors.
- - The value is a comma separated list of door names. This is how the map modder will refer to your door. These should go left to right and then top to bottom.
+ - The value is a comma separated list of door names. This is how the map modder will refer to your door.
+    - **Name your doors going left to right and then top to bottom.**
 
 ## Door images
 
