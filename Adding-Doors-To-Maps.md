@@ -55,4 +55,4 @@ Here are the textures SDV provides:
 
 [[https://i.imgur.com/3KfL5nD.png]]
 
-From left to right they're named `light`, `window`, and `saloon`.
+From left to right they're named `light`, `window`, and `saloon`. Note that if any mod edits the SDV texture where these are found (`LooseSprites/Cursors`) then Better Doors will reflect that. If you always want to use one of these, copy it to your own content pack. See [[Adding Door Textures]] for how to do that.
