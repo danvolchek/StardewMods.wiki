@@ -77,3 +77,10 @@ The animation is composed of four frames. Each frame is 3 tiles tall and 1 tile 
 
 ## Example content pack
 [[https://github.com/danvolchek/StardewMods/files/3091992/ExampleDoorPack.zip]]
+
+With this pack, map makers can use `example.exampledoorpack` as a unique id when setting door properties and use the following names:
+ - `spookyDoor` to get the spooky, inverted door.
+ - `coolDoor` to get the purple door.
+ - `superCoolDoor` to get the green door.
+
+To learn more about how you'd reference this door in a map, see [[Adding Doors To Maps]].
